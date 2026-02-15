@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Build/runtime
+.gradle/
+build/
+run/
+
+# Local env/tools
+.env
+.rr_assist/
+.rr_assist_global/
+
+# Logs
+actions.log
+*.log
